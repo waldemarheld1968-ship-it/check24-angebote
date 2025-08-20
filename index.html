@@ -1,14 +1,74 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <title>Check24 Angebote</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CHECK24 – Top Angebote</title>
+  <style>
+    :root{--bg:#f7f7f7;--card:#ffffff;--text:#0f172a;--muted:#475569;--accent:#0ea5e9}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text)}
+    header{padding:28px 16px;text-align:center}
+    h1{margin:0 0 6px 0;font-size:24px}
+    p.lead{margin:0;color:var(--muted);font-size:14px}
+    .wrap{max-width:980px;margin:0 auto;padding:16px}
+    .widget{background:var(--card);border:1px solid #e5e7eb;border-radius:12px;padding:18px;margin:14px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+    .widget h2{margin:0 0 10px 0;font-size:18px;color:var(--accent)}
+    .note{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 24px}
+  </style>
 </head>
 <body>
-  <h1>⚡ Strom & Gas vergleichen – sofort sparen!</h1>
+  <header>
+    <h1>CHECK24 – Top Angebote vergleichen</h1>
+    <p class="lead">Kostenlos vergleichen & sparen. Deine Rechner auf einer Seite.</p>
+  </header>
 
-  <!-- Dein Check24 Widget -->
-  <script src="https://files.check24.net/widgets/auto/1156146/c24pp-power-iframe/power-iframe.js"></script>
+  <div class="wrap">
+    <div class="note">Hinweis: Bei Abschlüssen kann eine Provision anfallen. Für dich bleibt der Preis gleich.</div>
 
+    <!-- 🔌 Strom (Ökostrom) -->
+    <div class="widget">
+      <h2>🔌 Ökostromtarife vergleichen</h2>
+      <div style="width: 100%" id="c24pp-power-iframe" data-scrollto="begin" data-eco="yes"></div>
+      <script src="https://files.check24.net/widgets/auto/1156146/c24pp-power-iframe/power-iframe.js"></script>
+    </div>
+
+    <!-- 🔥 Gas -->
+    <div class="widget">
+      <h2>🔥 Gastarife vergleichen</h2>
+      <div style="width: 100%" id="c24pp-gas-iframe" data-scrollto="begin"></div>
+      <script src="https://files.check24.net/widgets/auto/1156146/c24pp-gas-iframe/gas-iframe.js"></script>
+    </div>
+
+    <!-- 🌐 DSL & Internet -->
+    <div class="widget">
+      <h2>🌐 DSL & Internet</h2>
+      <div style="width: 100%" id="c24pp-dsl-iframe"></div>
+      <script src="https://files.check24.net/widgets/auto/1156146/c24pp-dsl-iframe/dsl-iframe.js"></script>
+    </div>
+
+    <!-- 📱 Handyvertrag (SIM / Mobilfunk) -->
+    <div class="widget">
+      <h2>📱 Handyvertrag (SIM‑only)</h2>
+      <div style="width: 100%" id="c24pp-mobileservice-iframe"></div>
+      <script src="https://files.check24.net/widgets/auto/1156146/c24pp-mobileservice-iframe/sim-only-iframe.js"></script>
+    </div>
+
+    <!-- 📦 Versicherung / Pakete -->
+    <div class="widget">
+      <h2>📦 Versicherung & Pakete</h2>
+      <div style="width: 100%" id="c24pp-package-iframe" data-offer="allgemein" data-scrollto="begin" data-forward-url="no"></div>
+      <script src="https://files.check24.net/widgets/auto/1156146/c24pp-package-iframe/package-iframe.js"></script>
+    </div>
+
+    <!-- 💰 Kredit – kommt später -->
+    <div class="widget">
+      <h2>💰 Kredit (folgt)</h2>
+      <p class="lead">Sobald du mir den Kredit‑Widget/Link sendest, füge ich ihn hier ein.</p>
+    </div>
+  </div>
+
+  <noscript style="display:block; text-align:center; padding:12px; color:#b91c1c;">
+    Bitte JavaScript aktivieren – sonst werden die Vergleichsrechner nicht geladen.
+  </noscript>
 </body>
 </html>
